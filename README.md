@@ -222,5 +222,6 @@ I would focus on improving the reliability of the existing invoice-processing wo
 - Refining extraction and verification behaviour based on observed processing results.
 - Validating the duplicate-detection assumption against the organisation's actual invoice-number policy.
 - Evaluating the verification rules against the organisation's actual purchase order and tax requirements.
+-PDF security and integrity validation: Introduce a validation layer before document processing to detect corrupted, malformed or invalid PDF files and reject them before they enter the OCR and AI extraction pipeline.
 
 ## Demo: https://drive.google.com/file/d/1gZ6DGFkre2Rmtj6wfTlBj-Ga4MtfssgW/view?usp=drivesdk
